@@ -42,10 +42,6 @@ WooCommerce-compatible and designed for fast, secure integration.
 - Website: [bchainpay.com](https://www.bchainpay.com/)  
 - Issues & suggestions: [GitHub Issues](https://github.com/BchainPay/wp-plugin-bchainpay/issues)
 
-## 📄 License
-
-MIT – see the `LICENSE` file in the repository.
-
 ---
 
 > Built with ❤️ by the **BchainPay** team
